@@ -1,0 +1,11 @@
+# Library Management System Dependencies
+
+# Core dependencies
+# Python 3.9+ (built-in modules used: tkinter, sqlite3, logging, configparser)
+
+# Optional dependencies for enhanced UI styling
+ttkthemes>=3.2.2
+
+# Development and testing dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0

@@ -1,0 +1,38 @@
+2025-11-05 21:32:32,478 - library_system - INFO - main.py:24 - Starting Library Management System
+2025-11-05 21:32:33,671 - library_system - INFO - main_window.py:55 - Main window initialized
+2025-11-05 21:32:33,673 - library_system - INFO - main_window.py:282 - Starting application main loop
+2025-11-05 21:32:43,007 - library_system - INFO - main_window.py:290 - Application shutdown complete
+2025-11-05 21:32:51,072 - library_system - INFO - main.py:24 - Starting Library Management System
+2025-11-05 21:32:51,373 - library_system - INFO - main_window.py:55 - Main window initialized
+2025-11-05 21:32:51,375 - library_system - INFO - main_window.py:282 - Starting application main loop
+2025-11-05 21:33:07,517 - library_system - INFO - main_window.py:258 - Application closing
+2025-11-05 21:33:07,521 - library_system - INFO - main_window.py:290 - Application shutdown complete
+2025-11-05 21:59:43,647 - library_system - INFO - main.py:24 - Starting Library Management System
+2025-11-05 21:59:43,945 - library_system - INFO - connection.py:45 - Database connection manager initialized for: data\library.db
+2025-11-05 21:59:43,946 - library_system - INFO - migrations.py:211 - Initializing database...
+2025-11-05 21:59:44,009 - library_system - INFO - migrations.py:18 - Creating database schema...
+2025-11-05 21:59:44,016 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,018 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,019 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,023 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,024 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,025 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,027 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,028 - library_system - INFO - connection.py:168 - SQL script executed successfully
+2025-11-05 21:59:44,029 - library_system - INFO - migrations.py:32 - Database schema created successfully
+2025-11-05 21:59:44,031 - library_system - INFO - migrations.py:262 - Adding sample data...
+2025-11-05 21:59:44,034 - library_system - INFO - migrations.py:298 - Sample data added successfully
+2025-11-05 21:59:44,035 - library_system - INFO - migrations.py:225 - Database initialization complete
+2025-11-05 21:59:44,036 - library_system - INFO - main_window.py:295 - Database initialized successfully
+2025-11-05 21:59:44,155 - library_system - INFO - main_window.py:59 - Main window initialized
+2025-11-05 21:59:44,156 - library_system - INFO - main_window.py:280 - Starting application main loop
+2025-11-05 22:01:10,401 - library_system - INFO - transaction_repository.py:257 - Book 3 checked out to member 3
+2025-11-05 22:01:10,402 - library_system - INFO - lending_service.py:65 - Book '1984' checked out to Bob Johnson
+2025-11-05 22:01:34,060 - library_system - INFO - transaction_repository.py:292 - Book returned for transaction 1
+2025-11-05 22:01:34,061 - library_system - INFO - lending_service.py:97 - Book '1984' returned by Bob Johnson
+2025-11-05 22:02:17,747 - library_system - INFO - transaction_repository.py:257 - Book 4 checked out to member 1
+2025-11-05 22:02:17,748 - library_system - INFO - lending_service.py:65 - Book 'Pride and Prejudice' checked out to John Doe
+2025-11-05 22:02:36,493 - library_system - INFO - transaction_repository.py:292 - Book returned for transaction 2
+2025-11-05 22:02:36,494 - library_system - INFO - lending_service.py:97 - Book 'Pride and Prejudice' returned by John Doe
+2025-11-05 22:02:51,665 - library_system - INFO - main_window.py:288 - Application shutdown complete
+2025-11-05 22:02:51,713 - library_system - INFO - connection.py:256 - Database connections closed
